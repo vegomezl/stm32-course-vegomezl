@@ -26,6 +26,19 @@ uint8_t numero4 = 0;
 uint8_t optionCalc = 0;
 uint8_t resultados = 0;
 
+uint8_t dummy_8bit = 123;
+uint16_t dummy_16bit = 1256;
+uint32_t dummy_32bit = 145678;
+
+uint8_t dummy_16bit_dec = 32;
+uint8_t dummy_16bit_hex = 0x20;
+uint8_t dummy_16bit_bin = 0b10000000;
+
+uint16_t Overflow_demo = 0;
+
+
+
+
 enum {						// Darle un numero a una variable
 	suma = 0,
 	resta = 1,
@@ -52,15 +65,38 @@ void Modulo(uint8_t x, uint8_t y);
 
 int main(void)
 {
+
+	dummy_16bit = 123;
+	dummy_32bit = 12345;
+	dummy_32bit = 12345678;
+
+	dummy_16bit_dec = 32;
+	dummy_16bit_hex = 0x20;
+	dummy_16bit_bin = 0b10000000;
+
+	dummy_16bit_bin = dummy_16bit_bin <<4;
+	dummy_16bit_bin = dummy_16bit_bin >>5; 		//
+
+	dummy_8bit = 255;
+	dummy_16bit = 255;
+	dummy_32bit = 255;
+
+	Overflow_demo = dummy_16bit +1;
+	Overflow_demo = Overflow_demo +1;
+
+
 	while(1){
 
-		numero1 = 55;			//renombrar variable
-		numero2 = 42;
-		FuncionCalcular ();   // aqui llamamos la funcion en el valor
-		optionCalc ++;
+//		numero1 = 55;			//renombrar variable
+//		numero2 = 42;
+//		FuncionCalcular ();   // aqui llamamos la funcion en el valor
+//		optionCalc ++;
+//
+//		numero4 = 5;  // numero 4
+//		numero1 &= 1;
 
-		numero4 = 5;  // numero 4
-		numero1 &= 1;
+
+
 
 	}
 }
